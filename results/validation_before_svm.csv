@@ -1,0 +1,181 @@
+﻿id,text,style,intent,amount,currency,beneficiary,phone,date,features,source,group_id,split,prediction,out_amount,out_currency,out_beneficiary,out_phone,out_date,forced_amount,forced_currency,forced_beneficiary,forced_phone,forced_date,slot_errors,error
+B0284,الـ money اللي بعتها هتوصل امتى,Mixed,status,,,,,,code_switching,synthetic,status-13,validation,status,,,,,,,,,,,,correct
+B0880,عايز طارق يستلم transfer بقيمة 1850 USD,Mixed,transfer,1850,USD,طارق,,,numeric|code_switching,synthetic,transfer-14,validation,transfer,1850,USD,,,,1850,USD,,,,beneficiary,extraction
+B0200,فين الـ activity بتاعة الحساب,Mixed,history,,,,,,code_switching,synthetic,history-17,validation,history,,,,,,,,,,,,correct
+B0490,متنفذش التحويل,Egyptian,cancel,,,,,,negation|dialect,synthetic,cancel-15,validation,cancel,,,,,,,,,,,,correct
+B0099,howa ana lesa ma3aya floos,Franco,balance,,,,,,transliteration,synthetic,balance-17,validation,balance,,,,,,,,,,,,correct
+B0190,هات نسخة من كشف الحساب,Egyptian,history,,,,,,dialect,synthetic,history-15,validation,history,,,,,,,,,,,,correct
+B0181,هل يمكن تنزيل سجل المعاملات,MSA,history,,,,,,standard,synthetic,history-13,validation,history,,,,,,,,,,,,correct
+B0855,yenfa3 teb3at 1700 egp le 010XXXX1063,Franco,transfer,1700,EGP,,010XXXX1063,,numeric|transliteration,synthetic,transfer-13,validation,transfer,1700,EGP,,010XXXX1063,,1700,EGP,,010XXXX1063,,,correct
+B0846,ينفع تبعت خمسمية جنيه لكريم,Egyptian,transfer,500,EGP,كريم,,,number_words|dialect,synthetic,transfer-13,validation,transfer,500,EGP,كريم,,,500,EGP,كريم,,,,correct
+B0100,معايا قد ايه cash في حسابي,Mixed,balance,,,,,,code_switching,synthetic,balance-17,validation,balance,,,,,,,,,,,,correct
+B0294,محصليش تأكيد ان الفلوس اتبعتت,Egyptian,status,,,,,,dialect,synthetic,status-16,validation,status,,,,,,,,,,,,correct
+B0860,ينفع send 1.5k جنيه لـ مها بكرة,Mixed,transfer,1500,EGP,مها,,بكرة,numeric_format|code_switching,synthetic,transfer-13,validation,transfer,1500,EGP,مها,,بكرة,1500,EGP,مها,,بكرة,,correct
+B0842,ينفع تبعت 1625 ج لسارة بكرة,Egyptian,transfer,1625,EGP,سارة,,بكرة,numeric|dialect,synthetic,transfer-13,validation,transfer,1625,EGP,سارة,,بكرة,1625,EGP,سارة,,بكرة,,correct
+B0087,me7tag a3raf el raseed el mota7,Franco,balance,,,,,,transliteration,synthetic,balance-14,validation,balance,,,,,,,,,,,,correct
+B0493,كيف ألغي تحويل المال,MSA,cancel,,,,,,standard,synthetic,cancel-16,validation,cancel,,,,,,,,,,,,correct
+B0381,هل تختلف الرسوم بين البنوك,MSA,fees,,,,,,standard,synthetic,fees-13,validation,fees,,,,,,,,,,,,correct
+B0899,e3mel 7awala le Laila be 100 asdy 1975 egp,Franco,transfer,1975,EGP,Laila,,,correction|transliteration,synthetic,transfer-15,validation,transfer,1975,EGP,Laila,,,1975,EGP,Laila,,,,correct
+B0898,اعمل حوالة لليلى بمبلغ 100 قصدي 1975 جنيه,Egyptian,transfer,1975,EGP,ليلى,,,correction|dialect,synthetic,transfer-15,validation,transfer,1975,EGP,ليلى,,,1975,EGP,ليلى,,,,correct
+B0094,بعد الخصم ده اتبقالي كام,Egyptian,balance,,,,,,dialect,synthetic,balance-16,validation,balance,,,,,,,,,,,,correct
+B0287,el 7awala et2a5aret keda leh,Franco,status,,,,,,transliteration,synthetic,status-14,validation,status,,,,,,,,,,,,correct
+B0090,حاطط كام في التوفير,Egyptian,balance,,,,,,dialect,synthetic,balance-15,validation,balance,,,,,,,,,,,,correct
+B0893,خصص حوالة إلى 010XXXX1073 بقيمة 1950 جنيه,MSA,transfer,1950,EGP,,010XXXX1073,,numeric,synthetic,transfer-15,validation,transfer,1950,EGP,,010XXXX1073,,1950,EGP,,010XXXX1073,,,correct
+B0868,عايز شادي يستلم transfer بقيمة الفين EGP,Mixed,transfer,2000,EGP,شادي,,,number_words|code_switching,synthetic,transfer-14,validation,transfer,2000,EGP,,,,2000,EGP,,,,beneficiary,extraction
+B0585,أحتاج بطاقة بديلة,MSA,other,,,,,,standard,synthetic,other-14,validation,other,,,,,,,,,,,,correct
+B0882,اعمل حوالة لحسن بمبلغ 1875 ج,Egyptian,transfer,1875,EGP,حسن,,,numeric|dialect,synthetic,transfer-15,validation,transfer,1875,EGP,حسن,,,1875,EGP,حسن,,,,correct
+B0185,ما آخر عملية شراء بالبطاقة,MSA,history,,,,,,standard,synthetic,history-14,validation,history,,,,,,,,,,,,correct
+B0498,امنع الفلوس توصل,Egyptian,cancel,,,,,,dialect,synthetic,cancel-17,validation,status,,,,,,,,,,,,intent
+B0841,هل يمكنك إرسال 1625 جنيه إلى سارة غدا,MSA,transfer,1625,EGP,سارة,,غدا,numeric,synthetic,transfer-13,validation,transfer,1625,EGP,سارة,,غدا,1625,EGP,سارة,,غدا,,correct
+B0858,ينفع تبعت ١٬٥٠٠ جنيه لمها بكرة,Egyptian,transfer,1500,EGP,مها,,بكرة,numeric_format|dialect,synthetic,transfer-13,validation,transfer,1500,EGP,مها,,بكرة,1500,EGP,مها,,بكرة,,correct
+B0391,a3la 3omola lel 7awala kam,Franco,fees,,,,,,transliteration,synthetic,fees-15,validation,fees,,,,,,,,,,,,correct
+B0481,ألغ عملية الإرسال فورا,MSA,cancel,,,,,,standard,synthetic,cancel-13,validation,status,,,,,,,,,,,,intent
+B0895,e3mel 7awala le 010XXXX1073 be 1950 egp,Franco,transfer,1950,EGP,,010XXXX1073,,numeric|transliteration,synthetic,transfer-15,validation,transfer,1950,EGP,,010XXXX1073,,1950,EGP,,010XXXX1073,,,correct
+B0085,أود الاطلاع على الرصيد المتاح للسحب,MSA,balance,,,,,,standard,synthetic,balance-14,validation,balance,,,,,,,,,,,,correct
+B0872,عايز بلال يستلم transfer بقيمة 1800,Mixed,transfer,1800,,بلال,,,implicit_currency|code_switching,synthetic,transfer-14,validation,transfer,1800,,,,,1800,,,,,beneficiary,extraction
+B0299,el floos lesa fel sekka,Franco,status,,,,,,transliteration,synthetic,status-17,validation,status,,,,,,,,,,,,correct
+B0851,yenfa3 teb3at 1675 le Hana,Franco,transfer,1675,,Hana,,,implicit_currency|transliteration,synthetic,transfer-13,validation,transfer,1675,,Hana,,,1675,,Hana,,,,correct
+B0843,yenfa3 teb3at 1625 egp le Sara bokra,Franco,transfer,1625,EGP,Sara,,bokra,numeric|transliteration,synthetic,transfer-13,validation,transfer,1625,EGP,Sara,,bokra,1625,EGP,Sara,,bokra,,correct
+B0082,شوفلي الكارت فيه كام,Egyptian,balance,,,,,,dialect,synthetic,balance-13,validation,other,,,,,,,,,,,,intent
+B0399,law 7awelt hayeta5ed meny 7aga,Franco,fees,,,,,,transliteration,synthetic,fees-17,validation,history,,,,,,,,,,,,intent
+B0488,ممكن اعمل undo للتحويل,Mixed,cancel,,,,,,code_switching,synthetic,cancel-14,validation,status,,,,,,,,,,,,intent
+B0595,3ayez alghi el kart,Franco,other,,,,,,transliteration,synthetic,other-16,validation,other,,,,,,,,,,,,correct
+B0290,التحويل فشل الفلوس رجعت,Egyptian,status,,,,,,dialect,synthetic,status-15,validation,cancel,,,,,,,,,,,,intent
+B0494,التحويل بيتلغي ازاي,Egyptian,cancel,,,,,,dialect,synthetic,cancel-16,validation,cancel,,,,,,,,,,,,correct
+B0850,ينفع تبعت 1675 لهنا,Egyptian,transfer,1675,,هنا,,,implicit_currency|dialect,synthetic,transfer-13,validation,transfer,1675,,هنا,,,1675,,هنا,,,,correct
+B0199,ala2y fein kol elly 3amelto 3al 7esab,Franco,history,,,,,,transliteration,synthetic,history-17,validation,history,,,,,,,,,,,,correct
+B0857,"هل يمكنك إرسال 1,500 جنيه إلى مها غدا",MSA,transfer,1500,EGP,مها,,غدا,numeric_format,synthetic,transfer-13,validation,transfer,1500,EGP,مها,,غدا,1500,EGP,مها,,غدا,,correct
+B0091,7atet kam fel tawfeer,Franco,balance,,,,,,transliteration,synthetic,balance-15,validation,balance,,,,,,,,,,,,correct
+B0092,كام في الـ savings account,Mixed,balance,,,,,,code_switching,synthetic,balance-15,validation,balance,,,,,,,,,,,,correct
+B0192,عايز copy من كشف الحساب,Mixed,history,,,,,,code_switching,synthetic,history-15,validation,history,,,,,,,,,,,,correct
+B0282,اللي حولته هيوصل امتى,Egyptian,status,,,,,,dialect,synthetic,status-13,validation,status,,,,,,,,,,,,correct
+B0491,matnafezsh el ta7weel,Franco,cancel,,,,,,negation|transliteration,synthetic,cancel-15,validation,cancel,,,,,,,,,,,,correct
+B0187,a5er 7aga eshtaretha bel kart eh,Franco,history,,,,,,transliteration,synthetic,history-14,validation,other,,,,,,,,,,,,intent
+B0485,هل يمكن التراجع عن حوالة,MSA,cancel,,,,,,standard,synthetic,cancel-14,validation,cancel,,,,,,,,,,,,correct
+B0093,ما المتبقي بعد آخر عملية خصم,MSA,balance,,,,,,standard,synthetic,balance-16,validation,history,,,,,,,,,,,,intent
+B0295,magaleesh ta2keed en el floos etba3atet,Franco,status,,,,,,transliteration,synthetic,status-16,validation,status,,,,,,,,,,,,correct
+B0183,anzel segel el 3amaleyat ezay,Franco,history,,,,,,transliteration,synthetic,history-13,validation,history,,,,,,,,,,,,correct
+B0400,لو عملت transfer هيتاخد مني حاجة,Mixed,fees,,,,,,code_switching,synthetic,fees-17,validation,fees,,,,,,,,,,,,correct
+B0389,ما أقصى عمولة للحوالة,MSA,fees,,,,,,standard,synthetic,fees-15,validation,fees,,,,,,,,,,,,correct
+B0098,هو انا لسه معايا فلوس,Egyptian,balance,,,,,,dialect,synthetic,balance-17,validation,balance,,,,,,,,,,,,correct
+B0852,ينفع send 1675 لـ هنا,Mixed,transfer,1675,,هنا,,,implicit_currency|code_switching,synthetic,transfer-13,validation,transfer,1675,,هنا,,,1675,,هنا,,,,correct
+B0390,اكتر حاجة ممكن تتخصم كمصاريف تحويل كام,Egyptian,fees,,,,,,dialect,synthetic,fees-15,validation,fees,,,,,,,,,,,,correct
+B0298,الفلوس لسه في السكة,Egyptian,status,,,,,,dialect,synthetic,status-17,validation,status,,,,,,,,,,,,correct
+B0889,خصص حوالة إلى دينا بقيمة ١٩٢٥ غدا,MSA,transfer,1925,,دينا,,غدا,implicit_currency,synthetic,transfer-15,validation,transfer,1925,,دينا,,غدا,1925,,دينا,,غدا,,correct
+B0848,ينفع send خمسمية EGP لـ كريم,Mixed,transfer,500,EGP,كريم,,,number_words|code_switching,synthetic,transfer-13,validation,transfer,500,EGP,كريم,,,500,EGP,كريم,,,,correct
+B0500,الحق الغي الـ payment قبل ما يوصل,Mixed,cancel,,,,,,code_switching,synthetic,cancel-17,validation,cancel,,,,,,,,,,,,correct
+B0888,اعمل حوالة لـ عمرو بقيمة اربعة الاف EGP please,Mixed,transfer,4000,EGP,عمرو,,,number_words|code_switching,synthetic,transfer-15,validation,transfer,4000,EGP,عمرو,,,4000,EGP,عمرو,,,,correct
+B0288,ليه في delay في الحوالة,Mixed,status,,,,,,code_switching,synthetic,status-14,validation,balance,,,,,,,,,,,,intent
+B0387,el bank bya5od kam 3ala el ta7weel,Franco,fees,,,,,,transliteration,synthetic,fees-14,validation,fees,,,,,,,,,,,,correct
+B0395,hadfa3 7aga 3ashan ab3at floos,Franco,fees,,,,,,transliteration,synthetic,fees-16,validation,cancel,,,,,,,,,,,,intent
+B0293,لم أتلق إشعارا بنجاح التحويل,MSA,status,,,,,,standard,synthetic,status-16,validation,status,,,,,,,,,,,,correct
+B0845,هل يمكنك إرسال خمسمائة جنيه إلى كريم,MSA,transfer,500,EGP,كريم,,,number_words,synthetic,transfer-13,validation,transfer,500,EGP,كريم,,,500,EGP,كريم,,,,correct
+B0866,عايز شادي يستلم الفين جنيه,Egyptian,transfer,2000,EGP,شادي,,,number_words|dialect,synthetic,transfer-14,validation,transfer,2000,EGP,,,,2000,EGP,,,,beneficiary,extraction
+B0597,شكرا على المساعدة,MSA,other,,,,,,standard,synthetic,other-17,validation,fees,,,,,,,,,,,,intent
+B0583,mesh 3aref ad5ol,Franco,other,,,,,,transliteration,synthetic,other-13,validation,fees,,,,,,,,,,,,intent
+B0281,متى سيصل المبلغ الذي أرسلته,MSA,status,,,,,,standard,synthetic,status-13,validation,status,,,,,,,,,,,,correct
+B0286,الحوالة اتأخرت كده ليه,Egyptian,status,,,,,,dialect,synthetic,status-14,validation,status,,,,,,,,,,,,correct
+B0383,el 3omola betefre2 men bank le bank,Franco,fees,,,,,,transliteration,synthetic,fees-13,validation,fees,,,,,,,,,,,,correct
+B0894,اعمل حوالة ل010XXXX1073 بمبلغ 1950 ج,Egyptian,transfer,1950,EGP,,010XXXX1073,,numeric|dialect,synthetic,transfer-15,validation,transfer,1950,EGP,,010XXXX1073,,1950,EGP,,010XXXX1073,,,correct
+B0887,e3mel 7awala le Amr be arba3 talaf geneh,Franco,transfer,4000,EGP,Amr,,,number_words|transliteration,synthetic,transfer-15,validation,transfer,4000,EGP,Amr,,,4000,EGP,Amr,,,,correct
+B0598,تسلم يا باشا,Egyptian,other,,,,,,dialect,synthetic,other-17,validation,status,,,,,,,,,,,,intent
+B0397,هل تُرسل الحوالة دون مقابل,MSA,fees,,,,,,standard,synthetic,fees-17,validation,status,,,,,,,,,,,,intent
+B0191,hat nos5a men kashf el 7esab,Franco,history,,,,,,transliteration,synthetic,history-15,validation,history,,,,,,,,,,,,correct
+B0496,ازاي اكنسل الـ transfer,Mixed,cancel,,,,,,code_switching,synthetic,cancel-16,validation,cancel,,,,,,,,,,,,correct
+B0599,teslam ya basha,Franco,other,,,,,,transliteration,synthetic,other-17,validation,balance,,,,,,,,,,,,intent
+B0844,ينفع send 1625 EGP لـ سارة بكرة,Mixed,transfer,1625,EGP,سارة,,بكرة,numeric|code_switching,synthetic,transfer-13,validation,transfer,1625,EGP,سارة,,بكرة,1625,EGP,سارة,,بكرة,,correct
+B0591,atlob floos men 7ad ezay,Franco,other,,,,,,transliteration,synthetic,other-15,validation,other,,,,,,,,,,,,correct
+B0886,اعمل حوالة لعمرو بمبلغ اربعة الاف ج,Egyptian,transfer,4000,EGP,عمرو,,,number_words|dialect,synthetic,transfer-15,validation,transfer,4000,EGP,عمرو,,,4000,EGP,عمرو,,,,correct
+B0869,أود أن يتلقى بلال مبلغ ١٨٠٠,MSA,transfer,1800,,بلال,,,implicit_currency,synthetic,transfer-14,validation,transfer,1800,,,,,1800,,,,,beneficiary,extraction
+B0853,هل يمكنك إرسال 1700 جنيه إلى 010XXXX1063,MSA,transfer,1700,EGP,,010XXXX1063,,numeric,synthetic,transfer-13,validation,transfer,1700,EGP,,010XXXX1063,,1700,EGP,,010XXXX1063,,,correct
+B0095,ba3d el 5asm da etba2aly kam,Franco,balance,,,,,,transliteration,synthetic,balance-16,validation,balance,,,,,,,,,,,,correct
+B0865,أود أن يتلقى شادي مبلغ ألفي جنيه,MSA,transfer,2000,EGP,شادي,,,number_words,synthetic,transfer-14,validation,transfer,2000,EGP,,,,2000,EGP,,,,beneficiary,extraction
+B0884,اعمل حوالة لـ حسن بقيمة 1875 EGP please,Mixed,transfer,1875,EGP,حسن,,,numeric|code_switching,synthetic,transfer-15,validation,transfer,1875,EGP,حسن,,,1875,EGP,حسن,,,,correct
+B0581,تعذر تسجيل الدخول,MSA,other,,,,,,standard,synthetic,other-13,validation,cancel,,,,,,,,,,,,intent
+B0863,3ayez Hazem yestelem 1750 egp,Franco,transfer,1750,EGP,Hazem,,,numeric|transliteration,synthetic,transfer-14,validation,transfer,1750,EGP,,,,1750,EGP,,,,beneficiary,extraction
+B0300,التحويل لسه processing,Mixed,status,,,,,,code_switching,synthetic,status-17,validation,status,,,,,,,,,,,,correct
+B0870,عايز بلال يستلم 1800,Egyptian,transfer,1800,,بلال,,,implicit_currency|dialect,synthetic,transfer-14,validation,status,,,,,,1800,,,,,beneficiary,both
+B0182,انزل سجل العمليات ازاي,Egyptian,history,,,,,,dialect,synthetic,history-13,validation,history,,,,,,,,,,,,correct
+B0195,3ayez a3raf elly da5al welly 5arag,Franco,history,,,,,,transliteration,synthetic,history-16,validation,history,,,,,,,,,,,,correct
+B0584,عندي مشكلة في الـ login,Mixed,other,,,,,,code_switching,synthetic,other-13,validation,balance,,,,,,,,,,,,intent
+B0392,ايه الـ maximum لعمولة التحويل,Mixed,fees,,,,,,code_switching,synthetic,fees-15,validation,fees,,,,,,,,,,,,correct
+B0483,elghi 3amaleyet el ersal 7alan,Franco,cancel,,,,,,transliteration,synthetic,cancel-13,validation,history,,,,,,,,,,,,intent
+B0186,آخر حاجة اشتريتها بالكارت ايه,Egyptian,history,,,,,,dialect,synthetic,history-14,validation,history,,,,,,,,,,,,correct
+B0386,البنك بياخد كام على التحويل,Egyptian,fees,,,,,,dialect,synthetic,fees-14,validation,fees,,,,,,,,,,,,correct
+B0849,هل يمكنك إرسال ١٦٧٥ إلى هنا,MSA,transfer,1675,,هنا,,,implicit_currency,synthetic,transfer-13,validation,transfer,1675,,هنا,,,1675,,هنا,,,,correct
+B0482,الغي عملية الارسال حالا,Egyptian,cancel,,,,,,dialect,synthetic,cancel-13,validation,status,,,,,,,,,,,,intent
+B0396,هدفع كام لو عملت send للفلوس,Mixed,fees,,,,,,code_switching,synthetic,fees-16,validation,cancel,,,,,,,,,,,,intent
+B0081,تحقق من رصيد بطاقتي,MSA,balance,,,,,,standard,synthetic,balance-13,validation,other,,,,,,,,,,,,intent
+B0385,كم يتقاضى البنك مقابل التحويل,MSA,fees,,,,,,standard,synthetic,fees-14,validation,status,,,,,,,,,,,,intent
+B0900,اعمل حوالة لـ ليلى بقيمة 100 قصدي 1975 EGP please,Mixed,transfer,1975,EGP,ليلى,,,correction|code_switching,synthetic,transfer-15,validation,transfer,1975,EGP,ليلى,,,1975,EGP,ليلى,,,,correct
+B0600,شكرا على الـ support,Mixed,other,,,,,,code_switching,synthetic,other-17,validation,fees,,,,,,,,,,,,intent
+B0587,me7tag kart badal fa2ed,Franco,other,,,,,,transliteration,synthetic,other-14,validation,other,,,,,,,,,,,,correct
+B0393,هل أتحمل تكلفة إرسال النقود,MSA,fees,,,,,,standard,synthetic,fees-16,validation,fees,,,,,,,,,,,,correct
+B0588,محتاج replacement للكارت,Mixed,other,,,,,,code_switching,synthetic,other-14,validation,other,,,,,,,,,,,,correct
+B0388,البنك بياخد كام ع الـ transfer,Mixed,fees,,,,,,code_switching,synthetic,fees-14,validation,fees,,,,,,,,,,,,correct
+B0089,كم يبلغ رصيد حساب التوفير,MSA,balance,,,,,,standard,synthetic,balance-15,validation,balance,,,,,,,,,,,,correct
+B0883,e3mel 7awala le Hassan be 1875 egp,Franco,transfer,1875,EGP,Hassan,,,numeric|transliteration,synthetic,transfer-15,validation,transfer,1875,EGP,Hassan,,,1875,EGP,Hassan,,,,correct
+B0196,وريني الفلوس in و out,Mixed,history,,,,,,code_switching,synthetic,history-16,validation,history,,,,,,,,,,,,correct
+B0296,مفيش notification الفلوس اتبعتت ولا إيه,Mixed,status,,,,,,code_switching,synthetic,status-16,validation,status,,,,,,,,,,,,correct
+B0879,3ayez Tarek yestelem 1850 usd,Franco,transfer,1850,USD,Tarek,,,numeric|transliteration,synthetic,transfer-14,validation,fees,,,,,,1850,USD,,,,beneficiary,both
+B0890,اعمل حوالة لدينا بمبلغ 1925 بكرة,Egyptian,transfer,1925,,دينا,,بكرة,implicit_currency|dialect,synthetic,transfer-15,validation,transfer,1925,,دينا,,بكرة,1925,,دينا,,بكرة,,correct
+B0289,هل عاد المبلغ بعد فشل التحويل,MSA,status,,,,,,standard,synthetic,status-15,validation,status,,,,,,,,,,,,correct
+B0861,أود أن يتلقى حازم مبلغ 1750 جنيه,MSA,transfer,1750,EGP,حازم,,,numeric,synthetic,transfer-14,validation,transfer,1750,EGP,,,,1750,EGP,,,,beneficiary,extraction
+B0398,لو حولت هيتاخد مني حاجة,Egyptian,fees,,,,,,dialect,synthetic,fees-17,validation,fees,,,,,,,,,,,,correct
+B0086,محتاج اعرف الرصيد اللي ينفع اسحبه,Egyptian,balance,,,,,,dialect,synthetic,balance-14,validation,balance,,,,,,,,,,,,correct
+B0873,أود أن يتلقى صاحب الرقم 010XXXX1068 مبلغ 1825 جنيه غدا,MSA,transfer,1825,EGP,,010XXXX1068,غدا,numeric,synthetic,transfer-14,validation,transfer,1825,EGP,,010XXXX1068,غدا,1825,EGP,,010XXXX1068,غدا,,correct
+B0896,اعمل حوالة لـ 010XXXX1073 بقيمة 1950 EGP please,Mixed,transfer,1950,EGP,,010XXXX1073,,numeric|code_switching,synthetic,transfer-15,validation,transfer,1950,EGP,,010XXXX1073,,1950,EGP,,010XXXX1073,,,correct
+B0291,el ta7weel feshel el floos rege3et,Franco,status,,,,,,transliteration,synthetic,status-15,validation,cancel,,,,,,,,,,,,intent
+B0292,بعد الـ failed transfer فلوسي رجعت,Mixed,status,,,,,,code_switching,synthetic,status-15,validation,cancel,,,,,,,,,,,,intent
+B0083,shofly el kart feeh kam,Franco,balance,,,,,,transliteration,synthetic,balance-13,validation,other,,,,,,,,,,,,intent
+B0596,ممكن cancel للبطاقة,Mixed,other,,,,,,code_switching,synthetic,other-16,validation,cancel,,,,,,,,,,,,intent
+B0193,ما الذي دخل وخرج من حسابي,MSA,history,,,,,,standard,synthetic,history-16,validation,balance,,,,,,,,,,,,intent
+B0856,ينفع send 1700 EGP لـ 010XXXX1063,Mixed,transfer,1700,EGP,,010XXXX1063,,numeric|code_switching,synthetic,transfer-13,validation,transfer,1700,EGP,,010XXXX1063,,1700,EGP,,010XXXX1063,,,correct
+B0891,e3mel 7awala le Dina be 1925 bokra,Franco,transfer,1925,,Dina,,bokra,implicit_currency|transliteration,synthetic,transfer-15,validation,transfer,1925,,Dina,,bokra,1925,,Dina,,bokra,,correct
+B0484,cancel عملية الإرسال حالا,Mixed,cancel,,,,,,code_switching,synthetic,cancel-13,validation,cancel,,,,,,,,,,,,correct
+B0874,عايز صاحب الرقم 010XXXX1068 يستلم 1825 ج بكرة,Egyptian,transfer,1825,EGP,,010XXXX1068,بكرة,numeric|dialect,synthetic,transfer-14,validation,transfer,1825,EGP,,010XXXX1068,بكرة,1825,EGP,,010XXXX1068,بكرة,,correct
+B0189,أحتاج نسخة من كشف حسابي,MSA,history,,,,,,standard,synthetic,history-15,validation,history,,,,,,,,,,,,correct
+B0487,momken arga3 fe ta7weela,Franco,cancel,,,,,,transliteration,synthetic,cancel-14,validation,cancel,,,,,,,,,,,,correct
+B0871,3ayez Belal yestelem 1800,Franco,transfer,1800,,Belal,,,implicit_currency|transliteration,synthetic,transfer-14,validation,fees,,,,,,1800,,,,,beneficiary,both
+B0184,اعمل download لكشف الحساب ازاي,Mixed,history,,,,,,code_switching,synthetic,history-13,validation,other,,,,,,,,,,,,intent
+B0197,أين سجل المعاملات المنفذة,MSA,history,,,,,,standard,synthetic,history-17,validation,history,,,,,,,,,,,,correct
+B0897,خصص حوالة إلى ليلى بقيمة 100 بل 1975 جنيه,MSA,transfer,1975,EGP,ليلى,,,correction,synthetic,transfer-15,validation,transfer,1975,EGP,ليلى,,,1975,EGP,ليلى,,,,correct
+B0582,مش عارف ادخل,Egyptian,other,,,,,,dialect,synthetic,other-13,validation,other,,,,,,,,,,,,correct
+B0592,ازاي اعمل request للفلوس,Mixed,other,,,,,,code_switching,synthetic,other-15,validation,cancel,,,,,,,,,,,,intent
+B0194,عايز اعرف اللي دخل واللي خرج,Egyptian,history,,,,,,dialect,synthetic,history-16,validation,history,,,,,,,,,,,,correct
+B0877,أود أن يتلقى طارق مبلغ 1850 دولار,MSA,transfer,1850,USD,طارق,,,numeric,synthetic,transfer-14,validation,transfer,1850,USD,,,,1850,USD,,,,beneficiary,extraction
+B0495,el ta7weel byetelghi ezay,Franco,cancel,,,,,,transliteration,synthetic,cancel-16,validation,fees,,,,,,,,,,,,intent
+B0499,emna3 el floos tewsal,Franco,cancel,,,,,,transliteration,synthetic,cancel-17,validation,status,,,,,,,,,,,,intent
+B0590,اطلب فلوس من حد ازاي,Egyptian,other,,,,,,dialect,synthetic,other-15,validation,other,,,,,,,,,,,,correct
+B0088,الـ available balance بتاعي كام,Mixed,balance,,,,,,code_switching,synthetic,balance-14,validation,balance,,,,,,,,,,,,correct
+B0492,ماتعملش transfer,Mixed,cancel,,,,,,negation|code_switching,synthetic,cancel-15,validation,status,,,,,,,,,,,,intent
+B0096,بعد آخر debit فاضل كام,Mixed,balance,,,,,,code_switching,synthetic,balance-16,validation,history,,,,,,,,,,,,intent
+B0881,خصص حوالة إلى حسن بقيمة 1875 جنيه,MSA,transfer,1875,EGP,حسن,,,numeric,synthetic,transfer-15,validation,transfer,1875,EGP,حسن,,,1875,EGP,حسن,,,,correct
+B0864,عايز حازم يستلم transfer بقيمة 1750 EGP,Mixed,transfer,1750,EGP,حازم,,,numeric|code_switching,synthetic,transfer-14,validation,transfer,1750,EGP,,,,1750,EGP,,,,beneficiary,extraction
+B0188,ايه آخر card payment,Mixed,history,,,,,,code_switching,synthetic,history-14,validation,history,,,,,,,,,,,,correct
+B0859,yenfa3 teb3at 1.5k egp le Maha bokra,Franco,transfer,1500,EGP,Maha,,bokra,numeric_format|transliteration,synthetic,transfer-13,validation,transfer,1500,EGP,Maha,,bokra,1500,EGP,Maha,,bokra,,correct
+B0497,أوقف العملية قبل وصول المال,MSA,cancel,,,,,,standard,synthetic,cancel-17,validation,cancel,,,,,,,,,,,,correct
+B0854,ينفع تبعت 1700 ج ل010XXXX1063,Egyptian,transfer,1700,EGP,,010XXXX1063,,numeric|dialect,synthetic,transfer-13,validation,transfer,1700,EGP,,010XXXX1063,,1700,EGP,,010XXXX1063,,,correct
+B0847,yenfa3 teb3at 5omsomeya geneh le Karim,Franco,transfer,500,EGP,Karim,,,number_words|transliteration,synthetic,transfer-13,validation,transfer,500,EGP,Karim,,,500,EGP,Karim,,,,correct
+B0593,هل يمكنني إلغاء البطاقة,MSA,other,,,,,,standard,synthetic,other-16,validation,cancel,,,,,,,,,,,,intent
+B0589,كيف أطلب المال من شخص,MSA,other,,,,,,standard,synthetic,other-15,validation,other,,,,,,,,,,,,correct
+B0097,ما قيمة الأموال التي أملكها حاليا,MSA,balance,,,,,,standard,synthetic,balance-17,validation,status,,,,,,,,,,,,intent
+B0862,عايز حازم يستلم 1750 ج,Egyptian,transfer,1750,EGP,حازم,,,numeric|dialect,synthetic,transfer-14,validation,transfer,1750,EGP,,,,1750,EGP,,,,beneficiary,extraction
+B0198,الاقي فين كل اللي عملته ع الحساب,Egyptian,history,,,,,,dialect,synthetic,history-17,validation,history,,,,,,,,,,,,correct
+B0283,elly 7awelto hayewsal emta,Franco,status,,,,,,transliteration,synthetic,status-13,validation,history,,,,,,,,,,,,intent
+B0885,خصص حوالة إلى عمرو بقيمة أربعة آلاف جنيه,MSA,transfer,4000,EGP,عمرو,,,number_words,synthetic,transfer-15,validation,transfer,4000,EGP,عمرو,,,4000,EGP,عمرو,,,,correct
+B0594,عايز الغي الكارت,Egyptian,other,,,,,,dialect,synthetic,other-16,validation,cancel,,,,,,,,,,,,intent
+B0384,الـ fees بتتغير حسب البنك,Mixed,fees,,,,,,code_switching,synthetic,fees-13,validation,fees,,,,,,,,,,,,correct
+B0489,لا تنفذ أمر التحويل,MSA,cancel,,,,,,negation,synthetic,cancel-15,validation,cancel,,,,,,,,,,,,correct
+B0586,محتاج كارت بدل فاقد,Egyptian,other,,,,,,dialect,synthetic,other-14,validation,other,,,,,,,,,,,,correct
+B0382,العمولة بتفرق من بنك لبنك,Egyptian,fees,,,,,,dialect,synthetic,fees-13,validation,fees,,,,,,,,,,,,correct
+B0875,3ayez sa7eb el ra2m 010XXXX1068 yestelem 1825 egp bokra,Franco,transfer,1825,EGP,,010XXXX1068,bokra,numeric|transliteration,synthetic,transfer-14,validation,transfer,1825,EGP,,010XXXX1068,bokra,1825,EGP,,010XXXX1068,bokra,,correct
+B0876,عايز صاحب الرقم 010XXXX1068 يستلم transfer بقيمة 1825 EGP بكرة,Mixed,transfer,1825,EGP,,010XXXX1068,بكرة,numeric|code_switching,synthetic,transfer-14,validation,transfer,1825,EGP,,010XXXX1068,بكرة,1825,EGP,,010XXXX1068,بكرة,,correct
+B0486,ممكن ارجع في تحويلة,Egyptian,cancel,,,,,,dialect,synthetic,cancel-14,validation,cancel,,,,,,,,,,,,correct
+B0084,check الكارت عليه كام,Mixed,balance,,,,,,code_switching,synthetic,balance-13,validation,other,,,,,,,,,,,,intent
+B0878,عايز طارق يستلم 1850 دولار,Egyptian,transfer,1850,USD,طارق,,,numeric|dialect,synthetic,transfer-14,validation,transfer,1850,USD,,,,1850,USD,,,,beneficiary,extraction
+B0892,اعمل حوالة لـ دينا بقيمة 1925 please بكرة,Mixed,transfer,1925,,دينا,,بكرة,implicit_currency|code_switching,synthetic,transfer-15,validation,transfer,1925,,دينا,,بكرة,1925,,دينا,,بكرة,,correct
+B0867,3ayez Shady yestelem alfein geneh,Franco,transfer,2000,EGP,Shady,,,number_words|transliteration,synthetic,transfer-14,validation,transfer,2000,EGP,,,,2000,EGP,,,,beneficiary,extraction
+B0394,هدفع حاجة عشان ابعت فلوس,Egyptian,fees,,,,,,dialect,synthetic,fees-16,validation,fees,,,,,,,,,,,,correct
+B0285,ما سبب تأخر الحوالة,MSA,status,,,,,,standard,synthetic,status-14,validation,status,,,,,,,,,,,,correct
+B0297,هل ما زالت الحوالة قيد التنفيذ,MSA,status,,,,,,standard,synthetic,status-17,validation,status,,,,,,,,,,,,correct

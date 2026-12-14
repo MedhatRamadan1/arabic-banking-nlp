@@ -1,0 +1,39 @@
+﻿id,text,style,prompt,intent,amount,currency,beneficiary,phone,date,prediction,out_amount,out_currency,out_beneficiary,out_phone,out_date,forced_amount,forced_currency,forced_beneficiary,forced_phone,forced_date,slot_errors,error
+H001,من فضلك حول مبلغ 500 جنيه لمحمد,MSA,transfer,transfer,500,EGP,محمد,,,transfer,500,EGP,محمد,,,500,EGP,محمد,,,,correct
+H002,كم رصيدي في الحساب؟,MSA,balance,balance,,,,,,balance,,,,,,,,,,,,correct
+H003,أرسل لي اخر 5 عمليات قمت بها,MSA,history,history,,,,,,history,,,,,,,,,,,,correct
+H004,ما هو حالة اخر تحويلة وهل وصلت للمستلم؟,MSA,status,status,,,,,,status,,,,,,,,,,,,correct
+H005,كم تكلفة ارسال 2000 جنيه؟,MSA,fees,fees,,,,,,fees,,,,,,,,,,,,correct
+H006,الغي اخر عملية متفق عليها,MSA,cancel,cancel,,,,,,cancel,,,,,,,,,,,,correct
+H007,السلام عليكم,MSA,other,other,,,,,,other,,,,,,,,,,,,correct
+H008,مرحبا اريد تحويل 500 لابني الان,MSA,transfer,transfer,500,,,,الان,transfer,500,,,,الان,500,,,,الان,,correct
+H009,ااريد معرقة كام يوجد في حسابي,MSA,balance,balance,,,,,,balance,,,,,,,,,,,,correct
+H010,ارسل لي  السج لاخر 10 عمليات,MSA,history,history,,,,,,history,,,,,,,,,,,,correct
+H011,هل وصلت اخر تحويلة بنجاح؟,MSA,status,status,,,,,,status,,,,,,,,,,,,correct
+H014,اريد التواصل مع موظف,MSA,other,other,,,,,,other,,,,,,,,,,,,correct
+H026,يسطا هو تكلفة تحويل الف جنيه كام,Egyptian,fees,fees,,,,,,fees,,,,,,,,,,,,correct
+H027,بقول خلاص الغي اي تحويلة جاية,Egyptian,cancel,cancel,,,,,,cancel,,,,,,,,,,,,correct
+H033,هب مصاريف التحويل كام,Egyptian,fees,fees,,,,,,fees,,,,,,,,,,,,correct
+H034,كنسل التحويلة,Egyptian,cancel,cancel,,,,,,cancel,,,,,,,,,,,,correct
+H035,مساء الخير,Egyptian,other,other,,,,,,other,,,,,,,,,,,,correct
+H037,معايا فلوس قد ايه عشان عايز ابعت تحويلة,Egyptian,balance,balance,,,,,,balance,,,,,,,,,,,,correct
+H040,هي رسوم التحويل كام وهل هي ثابته,Egyptian,fees,fees,,,,,,fees,,,,,,,,,,,,correct
+H041,متبعتش الحوالة اللي اتفقنا عليها كنسل خلاص,Egyptian,cancel,cancel,,,,,,cancel,,,,,,,,,,,,correct
+H043,بقولك يزميلي ابعت الف جنيه لابويا,Egyptian,transfer,transfer,1000,EGP,,,,transfer,1000,EGP,,,,1000,EGP,,,,,correct
+H044,معايا كام في الحساب,Egyptian,balance,balance,,,,,,balance,,,,,,,,,,,,correct
+H046,الحوالة وصلت ولا لسة؟,Egyptian,status,status,,,,,,status,,,,,,,,,,,,correct
+H047,الرسوم التحويلة كام,Egyptian,fees,fees,,,,,,fees,,,,,,,,,,,,correct
+H048,خلاص متبعتش التحويلة بتاعت الاسبوع الجاي,Egyptian,cancel,cancel,,,,,,cancel,,,,,,,,,,,,correct
+H050,عايزك تبعت حوالي الفين ونص لصاحبي موحا,Egyptian,transfer,transfer,2500,,موحا,,,transfer,2500,,موحا,,,2500,,موحا,,,,correct
+H051,Ma3aya felos kam,Franco,balance,balance,,,,,,balance,,,,,,,,,,,,correct
+H054,eh el denya el ta7wela weslet wala eh,Franco,fees,status,,,,,,status,,,,,,,,,,,,correct
+H062,El3'y el 3amaleya bta3et bokra,Franco,cancel,cancel,,,,,,history,,,,,,,,,,,,intent
+H063,Ezayak 3amel eh,Franco,other,other,,,,,,other,,,,,,,,,,,,correct
+H069,elghy el 3amaleya bta3et bokra,Franco,cancel,cancel,,,,,,cancel,,,,,,,,,,,,correct
+H076,5alas cancel el ta7wela,Mixed,cancel,cancel,,,,,,cancel,,,,,,,,,,,,correct
+H082,el fee kam l kol 1000 geneh,Mixed,fees,fees,,,,,,fees,,,,,,,,,,,,correct
+H086,Bos basa 3la el balance we 2oly kam,Mixed,balance,balance,,,,,,balance,,,,,,,,,,,,correct
+H089,لو هبعت 500 ج هتكلف كام ك fee,Mixed,fees,fees,,,,,,fees,,,,,,,,,,,,correct
+H098,bro how r u,Mixed,other,other,,,,,,other,,,,,,,,,,,,correct
+H099,send 500 ج ل ياسر,Mixed,transfer,transfer,500,EGP,ياسر,,,transfer,500,EGP,ياسر,,,500,EGP,ياسر,,,,correct
+H100,معايا balance كام,Mixed,balance,balance,,,,,,balance,,,,,,,,,,,,correct

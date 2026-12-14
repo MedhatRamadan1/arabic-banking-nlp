@@ -1,0 +1,85 @@
+﻿id,text,style,intent,amount,currency,beneficiary,phone,date,prediction,out_amount,out_currency,out_beneficiary,out_phone,out_date,forced_amount,forced_currency,forced_beneficiary,forced_phone,forced_date,slot_errors,error
+T001,أحتاج أن أعرف كم بقي في حسابي بعد دفع الإيجار,MSA,balance,,,,,,balance,,,,,,,,,,,,correct
+T002,قبل ما أحول لحد قولي فاضلي كام,Egyptian,balance,,,,,,balance,,,,,,,,,,,,correct
+T003,momken t2oly fadelly floos ad eh 3al kart,Franco,balance,,,,,,balance,,,,,,,,,,,,correct
+T004,وريني الـ balance بعد آخر خصم,Mixed,balance,,,,,,balance,,,,,,,,,,,,correct
+T005,كم يبلغ مجموع مدخراتي المتاحة الآن,MSA,balance,,,,,,balance,,,,,,,,,,,,correct
+T006,الكارت شايل كام جنيه دلوقت,Egyptian,balance,,,,,,balance,,,,,,,,,,,,correct
+T007,kam geneh ma3aya abl ma edfa3,Franco,balance,,,,,,balance,,,,,,,,,,,,correct
+T008,فيه رصيد كفاية في الـ wallet ولا فاضية,Mixed,balance,,,,,,balance,,,,,,,,,,,,correct
+T009,هل أملك ما يكفي لسداد ألف جنيه من حسابي,MSA,balance,,,,,,transfer,1000,EGP,,,,,,,,,,intent
+T010,لسه معايا ألف في البنك؟,Egyptian,balance,,,,,,balance,,,,,,,,,,,,correct
+T011,3andi kfaya lel mashwarein wala el 7esab fady,Franco,balance,,,,,,balance,,,,,,,,,,,,correct
+T012,ممكن أعرف available amount كام,Mixed,balance,,,,,,balance,,,,,,,,,,,,correct
+T013,أرجو منع تنفيذ الحوالة المستحقة يوم الجمعة,MSA,cancel,,,,,,cancel,,,,,,,,,,,,correct
+T014,فكك من التحويلة اللي قولتلك عليها,Egyptian,cancel,,,,,,fees,,,,,,,,,,,,intent
+T015,wa2af el 7awala abl ma tetnefiz,Franco,cancel,,,,,,cancel,,,,,,,,,,,,correct
+T016,عايز أوقف الـ transfer قبل التنفيذ,Mixed,cancel,,,,,,cancel,,,,,,,,,,,,correct
+T017,أود الرجوع عن إرسال المبلغ إلى سامر,MSA,cancel,,,,,,cancel,,,,,,,,,,,,correct
+T018,كنت هبعت لعمرو خلاص بلاش,Egyptian,cancel,,,,,,cancel,,,,,,,,,,,,correct
+T019,el8i 7awalet embare7 law yenfa3,Franco,cancel,,,,,,cancel,,,,,,,,,,,,correct
+T020,ماتعملش send للخمسمية,Mixed,cancel,,,,,,cancel,,,,,,,,,,,,correct
+T021,ألغوا أمري السابق بإرسال المال,MSA,cancel,,,,,,cancel,,,,,,,,,,,,correct
+T022,وقف تحويل المرتب الشهر ده,Egyptian,cancel,,,,,,cancel,,,,,,,,,,,,correct
+T023,mesh 3ayez el ta7weela tekamel,Franco,cancel,,,,,,cancel,,,,,,,,,,,,correct
+T024,لو لسه pending رجّع التحويلة,Mixed,cancel,,,,,,status,,,,,,,,,,,,intent
+T025,إذا أرسلت ألف جنيه فكم سأدفع فوق المبلغ,MSA,fees,,,,,,fees,,,,,,,,,,,,correct
+T026,عشان أحول تمنمية هتخصموا زيادة كام,Egyptian,fees,,,,,,fees,,,,,,,,,,,,correct
+T027,el 3omoola 3ala 350 geneh hatb2a kam,Franco,fees,,,,,,fees,,,,,,,,,,,,correct
+T028,لو عملت transfer بألف إيه التكلفة,Mixed,fees,,,,,,fees,,,,,,,,,,,,correct
+T029,هل توجد تكلفة عند نقل المال بين حساباتي,MSA,fees,,,,,,fees,,,,,,,,,,,,correct
+T030,الفلوس اللي بتاخدوها على الحوالة دي ثابتة,Egyptian,fees,,,,,,fees,,,,,,,,,,,,correct
+T031,beyet7aseb 3alaya 7aga law ba3at le bank tany,Franco,fees,,,,,,fees,,,,,,,,,,,,correct
+T032,كام عمولة send money للمحفظة,Mixed,fees,,,,,,fees,,,,,,,,,,,,correct
+T033,هل يدفع المرسل أم المستلم رسوم العملية,MSA,fees,,,,,,fees,,,,,,,,,,,,correct
+T034,هبعت ٥٠٠ من عندي المستلم هيتخصم منه حاجة؟,Egyptian,fees,,,,,,fees,,,,,,,,,,,,correct
+T035,fe masareef 3al ta7weel ben etneen nafs el bank,Franco,fees,,,,,,fees,,,,,,,,,,,,correct
+T036,في fee لو بعت لنفسي؟,Mixed,fees,,,,,,fees,,,,,,,,,,,,correct
+T037,أريد نسخة من معاملات الأسبوع الماضي,MSA,history,,,,,,history,,,,,,,,,,,,correct
+T038,هات اللي اتسحب مني من أول الشهر,Egyptian,history,,,,,,history,,,,,,,,,,,,correct
+T039,meen ba3atly floos el esboo3 elly fat,Franco,history,,,,,,history,,,,,,,,,,,,correct
+T040,نزّل statement بتاع الشهر ده,Mixed,history,,,,,,history,,,,,,,,,,,,correct
+T041,أظهر الحركات الدائنة في شهر مارس,MSA,history,,,,,,history,,,,,,,,,,,,correct
+T042,وريني آخر تحويلتين طلعوا من عندي,Egyptian,history,,,,,,history,,,,,,,,,,,,correct
+T043,warini kol 7aga et5asamet el naharda,Franco,history,,,,,,history,,,,,,,,,,,,correct
+T044,ممكن last 3 payments من الكارت,Mixed,history,,,,,,history,,,,,,,,,,,,correct
+T045,ما آخر المشتريات المسجلة على بطاقتي,MSA,history,,,,,,history,,,,,,,,,,,,correct
+T046,كنت دافع إيه امبارح بالكارت,Egyptian,history,,,,,,other,,,,,,,,,,,,intent
+T047,kashf lel 7esab men awal el sana,Franco,history,,,,,,history,,,,,,,,,,,,correct
+T048,عايز history الفلوس اللي دخلت,Mixed,history,,,,,,history,,,,,,,,,,,,correct
+T049,تحية طيبة لكم,MSA,other,,,,,,fees,,,,,,,,,,,,intent
+T050,صباح الفل عليكم,Egyptian,other,,,,,,other,,,,,,,,,,,,correct
+T051,saba7 el fol ya ged3an,Franco,other,,,,,,other,,,,,,,,,,,,correct
+T052,hello يا شباب,Mixed,other,,,,,,other,,,,,,,,,,,,correct
+T053,كيف أعيد تعيين الرقم السري,MSA,other,,,,,,other,,,,,,,,,,,,correct
+T054,ازاي أربط حساب تاني,Egyptian,other,,,,,,other,,,,,,,,,,,,correct
+T055,el kart etkasar a3mel eh,Franco,other,,,,,,other,,,,,,,,,,,,correct
+T056,الـ app بيقفل أول ما افتحه,Mixed,other,,,,,,other,,,,,,,,,,,,correct
+T057,هل تقبلون فتح حساب للقاصرين,MSA,other,,,,,,other,,,,,,,,,,,,correct
+T058,ينفع أدفع فاتورة الغاز هنا,Egyptian,other,,,,,,other,,,,,,,,,,,,correct
+T059,shokran 3ala ta3abkom,Franco,other,,,,,,other,,,,,,,,,,,,correct
+T060,تسلموا على الـ help,Mixed,other,,,,,,fees,,,,,,,,,,,,intent
+T061,هل اكتمل تحويل المال الذي طلبته أمس,MSA,status,,,,,,cancel,,,,,,,,,,,,intent
+T062,التحويلة وصلت ليوسف ولا معلقة,Egyptian,status,,,,,,status,,,,,,,,,,,,correct
+T063,el 7awala ba2alha sa3a lesa mawesletsh,Franco,status,,,,,,status,,,,,,,,,,,,correct
+T064,فيه update على الحوالة اللي عملتها,Mixed,status,,,,,,fees,,,,,,,,,,,,intent
+T065,استلمت إشعار الخصم فهل استلمت سعاد المبلغ,MSA,status,,,,,,status,,,,,,,,,,,,correct
+T066,اتخصموا مرتين واللي باعته مراحش,Egyptian,status,,,,,,history,,,,,,,,,,,,intent
+T067,ba3at 500 we mafeesh ta2keed weslo?,Franco,status,,,,,,status,,,,,,,,,,,,correct
+T068,التحويل rejected ولا نجح,Mixed,status,,,,,,status,,,,,,,,,,,,correct
+T069,هل أودع المبلغ المرتجع بعد رفض العملية,MSA,status,,,,,,status,,,,,,,,,,,,correct
+T070,بعت لأختي ولسه بتقول مجاش حاجة,Egyptian,status,,,,,,status,,,,,,,,,,,,correct
+T071,el ta7weel elly fat tam wala etrafaD,Franco,status,,,,,,status,,,,,,,,,,,,correct
+T072,الفلوس لسه pending من الصبح ليه,Mixed,status,,,,,,status,,,,,,,,,,,,correct
+T073,أرسل ٧٦٠ جنيه إلى صديقي فؤاد الآن,MSA,transfer,760,EGP,فؤاد,,الآن,transfer,760,EGP,فؤاد,,الآن,760,EGP,فؤاد,,الآن,,correct
+T074,عايزك تبعت ألفين ونص لأخويا شريف,Egyptian,transfer,2500,,شريف,,,transfer,2500,,شريف,,,2500,,شريف,,,,correct
+T075,7awel 315 egp le Salma Adel bokra,Franco,transfer,315,EGP,Salma Adel,,bokra,transfer,315,EGP,Salma Adel,,bokra,315,EGP,Salma Adel,,bokra,,correct
+T076,send 1.2k EGP لزميلتي سمر,Mixed,transfer,1200,EGP,سمر,,,transfer,1200,EGP,سمر,,,1200,EGP,سمر,,,,correct
+T077,أريد أن يتلقى هشام ٣٠ دولار غدا,MSA,transfer,30,USD,هشام,,غدا,transfer,30,USD,,,غدا,30,USD,,,غدا,beneficiary,extraction
+T078,دلوقتي ابعت ١٨٠ جنيه لبنتي,Egyptian,transfer,180,EGP,,,دلوقتي,transfer,180,EGP,,,دلوقتي,180,EGP,,,دلوقتي,,correct
+T079,eb3at 90 le 011XXXX7041,Franco,transfer,90,,,011XXXX7041,,transfer,90,,,011XXXX7041,,90,,,011XXXX7041,,,correct
+T080,ممكن transfer من حسابي لمي بقيمة 950 جنيه,Mixed,transfer,950,EGP,مي,,,transfer,950,EGP,مي,,,950,EGP,مي,,,,correct
+T081,يرجى تحويل ١٢٥٠ إلى 010XXXX8731 اليوم,MSA,transfer,1250,,,010XXXX8731,اليوم,transfer,1250,,,010XXXX8731,اليوم,1250,,,010XXXX8731,اليوم,,correct
+T082,ابعت ٣٥٠ قصدي ٤٥٠ لمدحت بعد بكرة,Egyptian,transfer,450,,مدحت,,بعد بكرة,transfer,450,,مدحت,,بعد بكرة,450,,مدحت,,بعد بكرة,,correct
+T083,3ayz a7awel alfein w nos le mama,Franco,transfer,2500,,,,,transfer,2500,,,,,2500,,,,,,correct
+T084,حول 80 USD to Kareem on 15/07,Mixed,transfer,80,USD,Kareem,,15/07,transfer,80,USD,Kareem,,15/07,80,USD,Kareem,,15/07,,correct
