@@ -1,10 +1,14 @@
 # Arabic banking NLP
 
-A bank customer writes **لو هبعت 500 ج هتكلف كام ك fee**. The amount suggests a transfer, but the customer wants the price. The original classifier predicted a payment instruction. After adding examples of indirect fee questions, it predicted **fees**.
+How would a banking chatbot understand messages like "حول 500 جنيه لأحمد" or "7awel 250 egp le Omar"? What if the customer is simply asking about transfer fees?
 
-This project tests how training data changes affect seven banking intents in Modern Standard Arabic (MSA), Egyptian Arabic, Franco-Arabic and Arabic-English messages. A separate rule-based extractor reads the amount, currency, beneficiary, phone and date of a transfer.
+I built this project to explore how traditional machine learning and rule-based techniques can work together to understand banking requests written in Egyptian Arabic, Modern Standard Arabic, Franco-Arabic, and a mix of Arabic and English.
 
-**On 84 held-out synthetic messages, logistic regression improved from 64 to 76 correct intents.** The complete pipeline returned the correct intent and all five fields on 75 messages, up from 58.
+The system classifies messages into seven banking intents and extracts relevant information such as amounts, currencies, recipient names, phone numbers, and dates.
+
+I compared Logistic Regression and Linear SVM using TF-IDF features, analyzed their mistakes, and improved the training data based on the errors I found.
+
+The final model achieved 90.5% intent classification accuracy on 84 held-out synthetic messages, compared to 76.2% before the improvements.
 
 [Annotation guide](ANNOTATION.md) · [Error analysis](ERROR_ANALYSIS.md) · [Notebook](walkthrough.ipynb) · [Excel review](Review.xlsx) · [Results](results/comparison.csv)
 
